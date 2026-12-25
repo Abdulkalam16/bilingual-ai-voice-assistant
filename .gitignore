@@ -1,0 +1,31 @@
+# Secrets (API keys)
+.env
+
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Editor settings
+.vscode/
+
+# Temporary audio files
+temp_audio/
+*.mp3
+*.wav
+
+# Runtime data
+data/alarms.json
+
+# Large dataset & cached matrices
+dataset/raw/
+dataset/*.npz
+
+# Old experiment models (keep final_model.pkl & final_vectorizer.pkl)
+models/intent_classifier_svm.pkl
+models/tfidf_vectorizer.pkl
+
+#dll problems
+download_dataset.py

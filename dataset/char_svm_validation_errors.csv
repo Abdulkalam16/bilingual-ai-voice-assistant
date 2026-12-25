@@ -1,0 +1,648 @@
+﻿sentence,intent,predicted_intent
+ஒரு அறையை இருண்டதாக ஆக்குங்கள்,iot_hue_lightdim,audio_volume_mute
+எனக்கு கிடைக்கும் நினைவகத்தில் நிலையை கொடுங்கள்,general_quirky,calendar_set
+இந்த பாடலை லூப் செய்,music_settings,play_music
+சத்தத்தை குறைவாக வைக்கவும்,audio_volume_down,audio_volume_mute
+ஹே ஹே,general_greet,play_music
+ஒலியை பெருக்கு,audio_volume_up,audio_volume_mute
+மென்மையானது,audio_volume_down,music_likeness
+பொழுதுபோக்கு மற்றும் கலை பற்றி தெரிய வேண்டும்,news_query,general_quirky
+நான் ஒரு நல்ல தூக்கம் பெற முடியும் என்று என் அறை விளக்குகள் மாற்ற,iot_hue_lightchange,general_quirky
+மணி சொல்லு,datetime_query,calendar_query
+முறையான சூத்திரம் மூலம்,weather_query,qa_factoid
+அது மிகவும் ஆபத்தான ஒன்று,weather_query,general_quirky
+இந்த பாடலின் வரிகளை எனக்கு மின்னஞ்சல் அனுப்புங்கள்,music_query,email_sendemail
+நான் நாளை காலை ஆறு மணிக்கு எழுந்திருக்க விரும்புகிறேன்,alarm_set,general_quirky
+தயவுசெய்து வாடி புள்ள வாடி வாடி புள்ள வாடி பாடல் போடவும்,play_music,play_audiobook
+மண்டல நேரம் அமைத்தல்,datetime_convert,datetime_query
+இப்போது ஃபார்முலா ஒன் பந்தயத்தில் முன்னணியில் இருப்பவர்,news_query,qa_factoid
+புதன்கிழமை காலை ஆறு மணிக்கு அலாரத்தை அணைக்கவும்,alarm_remove,alarm_set
+தொலைபேசிகள்,alarm_remove,email_querycontact
+கிழக்கு கடற்கரையில் மாலை எட்டு மணி என்றால் மெரினா கடற்கரையில் நேரம் என்ன,datetime_convert,datetime_query
+தினத்தந்தி இணையதளத்திற்கு என்னை அழைத்துச் செல்லுங்கள்,social_post,news_query
+நல்ல அசிஸ்டண்ட்கள்,news_query,cooking_recipe
+எனக்கு எந்த நாட்டுப்புறபாடலையும் இசைக்காதே,music_dislikeness,play_music
+இரவு உணவிற்கு ஆரோக்கியமான உணவுகளை எனக்கு பரிந்துரைக்க முடியுமா,cooking_recipe,recommendation_locations
+உங்கள் சமோசா செய்முறை நன்றாக இருந்தது,cooking_recipe,general_quirky
+ஹேய்,general_greet,general_quirky
+நான் மென்மையான ராக் கேட்க விரும்புகிறேன்,play_music,play_radio
+மதிப்பீடு,music_likeness,music_settings
+a. m. or p. m.,alarm_query,play_radio
+தொள்ளாயிரத்து தொண்ணூற்று ஒன்பது எப்.எம். தற்போது என்ன இசையை இயக்குகிறது,music_query,play_radio
+இன்று காலை பத்து மணிக்கு அலாரம் அமைக்கவும்,alarm_query,alarm_set
+தேவி ஸ்ரீ பிரசாத் நடிக்கவும்,play_music,qa_factoid
+எனது இசையின் விருப்பங்களை உங்களால் வழங்க முடியுமா,music_query,play_music
+எனக்கு பிடித்த பாடகர் விஜய் அன்டனி,music_likeness,play_music
+மிசோரத்தில் என்ன நடக்கிறது,news_query,recommendation_events
+அந்தப் பாடலை எனக்குப் பிடித்தவை பத்துப் பட்டியலில் சேர்,music_likeness,play_music
+ஏய் அலெக்சா என் குடியிருப்பில் டிஸ்கோ விளக்குகளை ஆன் செய்து பார்ட்டியை ஆரம்பிக்கலாம்,iot_hue_lighton,general_quirky
+தயவுசெய்து அணைக்கவும்,audio_volume_mute,iot_hue_lightoff
+செர்ரி பாம்டின் சமீபத்திய அட்டையை எனக்கு விளையாடு,play_music,play_game
+தற்போதைய இசை தலைப்பைச் சரிபார்க்கவும்,music_query,music_settings
+மூடை செட் பண்ணு பிளீஸ்,iot_hue_lightchange,iot_coffee
+என்னுடைய பிறந்த தேதி எந்த நாள்,datetime_query,calendar_query
+இந்த பாடல் திரும்ப போடு,music_settings,play_music
+எனக்கு எப்போதும் ஹிப் ஹாப் தான் புடிக்கும்,music_likeness,qa_factoid
+ஏழு வரை விளக்குகள் அணைக்கவும்,iot_hue_lightdim,iot_hue_lightoff
+படுக்கையறையில் விளக்குகளை அணைக்கவும்,iot_hue_lightdim,iot_hue_lightoff
+பேச வேண்டாம் தயவு செய்து,audio_volume_mute,audio_volume_up
+புதிய வழங்குநரிடமிருந்து ஏதேனும் புதுப்பிப்பைப் பெற்றோமா,news_query,email_query
+வீடற்றவர்கள் பற்றி சியாட்டில் நகர சபை என்ன செய்கிறது,news_query,general_quirky
+கரண்ட் ஆஃப் பண்ணு,iot_hue_lightoff,iot_wemo_off
+நேற்று இரவு யான்கீஸ் வென்றதா,news_query,general_quirky
+இந்த பாடலை கேட்கவும்,music_query,play_music
+இந்திய முறை வலைஒளி பாடல்கள்,news_query,play_podcasts
+அடுத்த விளையாட்டு கோடி அருவி,play_music,play_podcasts
+இரவு நேரப் பயன்முறை,iot_hue_lightdim,audio_volume_mute
+எனக்கு இரண்டு வடைகள் தேவை,takeaway_order,recommendation_locations
+அந்தப் பாடலை அடுத்து ஒலிக்கச் செய்யுங்கள்,play_music,music_query
+ஆஃப் பண்ணு ஆன் பண்ணு,iot_wemo_off,iot_wemo_on
+தயவுசெய்து எனது பிளேலிஸ்ட்டைச் சரிபார்க்கவும்,music_likeness,play_music
+அருகிலுள்ள சீன உணவகம் டெலிவரி செய்கிறதா,takeaway_query,recommendation_locations
+பாடலை மீண்டும் எப்படி போடுவது,music_query,music_settings
+தூங்க செல்,audio_volume_mute,iot_hue_lightoff
+இரவு நேரம்,general_quirky,datetime_query
+ஏதோ ஒன்று காதல்,play_music,general_quirky
+olly தொழில்நுட்ப ஒன்பது மூலம் எச்சரிக்கப்பட வேண்டும்,play_music,news_query
+ரொம்பப் பிரகாசமா இருக்கு,iot_hue_lightdim,iot_hue_lightup
+வானொலியில் வரும் பாடலை எந்த நபர் தயாரித்தார்,music_query,play_radio
+indie,play_music,qa_factoid
+தற்போது இங்கிலீஷ் பிரீமியர் லீக்கில் யார் முதலிடத்தில் இருக்கிறார்கள் என்பதை அறிய விரும்புகிறேன்,news_query,qa_factoid
+அடுத்த வாரம் பீட்சா,datetime_query,calendar_query
+தயவுசெய்து பதிலளிக்க வேண்டாம்,audio_volume_mute,email_sendemail
+இணையத்தை திறக்க,takeaway_order,play_radio
+தி ஏப்ரல் மாதம் ஒட்டகச்சிவிங்கி,news_query,datetime_query
+என்ன கேட்டரிங் பேக்கேஜ்கள் உள்ளன என்று என்னிடம் சொல்லுங்கள்,takeaway_query,lists_query
+சூரிய அஸ்தமனம் எப்போது,qa_factoid,datetime_query
+இந்த பாடல் வரிகள் பற்றி உங்களுக்கு தெரியுமா,music_query,music_likeness
+தயவுசெய்து என்னிடம் அமைதியாக பேசுங்கள்,audio_volume_down,audio_volume_mute
+கலரோட அளவை மாத்து,iot_hue_lightchange,audio_volume_other
+நாடு விட்டு நாடு செல்லும் போதைப்பொருள் பயன்பாடு அதிகரித்து வருகிறது,news_query,play_music
+நேற்று சச்சின் எத்தனை ரன்கள் எடுத்தார்,news_query,qa_factoid
+itunes புதிதாக என்ன இருக்கிறது,music_query,email_query
+டி. இமான் பாடலை பற்றி எனக்கு சில குறிப்புக்கள் தா,music_query,play_music
+தயவு செய்து இப்பொழுது ஓடும் பாடலை மீண்டும் இயக்கவும்,music_settings,play_music
+புகைப்படங்கள் க்கு கூட்டணிக்கு நன்றி,general_quirky,social_post
+சில பழைய பள்ளி ராப் போடு,play_music,play_radio
+சக்தியும் செல்வமும் மீண்டும் இணைந்தார்களா,news_query,general_quirky
+உதவியாளர் முழு நூலகத்தையும் மாற்றவும்,play_music,calendar_remove
+அருகில் உள்ள உணவகம்,takeaway_order,recommendation_locations
+நான் கடையில் டிஃப்ராஸ்டிங் உப்பு வாங்க வேண்டுமா,weather_query,recommendation_locations
+குளிர்சாதன பெட்டியை இயக்கு,iot_wemo_on,iot_cleaning
+தொடக்கத்தைத் தட்டி பின்னர் அமைப்புகளைத் தேர்ந்தெடுக்கவும்,alarm_query,lists_createoradd
+ஓரேவெனா குரல் ரெக்கார்டர் பாடல்களைச் சேமிக்கும் இடம் என்பதை கணினிப் பக்கம் அனுமதிக்கவும்,play_music,music_likeness
+ஆடியோவை ஆன் செய்யவும்,audio_volume_up,play_audiobook
+அலார கடிகாரம்,datetime_query,alarm_set
+ஒரு குறிப்பிட்ட வார்த்தையின் பொருள்,general_quirky,qa_definition
+சர்வதேச வர்த்தகம் மற்றும் வணிக சந்தை,news_query,play_audiobook
+கடிகாரத்தை திறக்கவும்,alarm_set,datetime_query
+அலாரம்,alarm_set,alarm_query
+தமிழ் நாட்டில மதுரைல எத்தனை மணி,datetime_query,datetime_convert
+எனக்கு வேடிக்கையாக இருங்கள்,general_joke,audio_volume_mute
+இன்று என்ன நடந்தது என்று கேட்க வேண்டுமா,general_quirky,weather_query
+உனக்கு எப்படி என்னை தெரியும்,general_quirky,datetime_query
+மதுரையில் புதிதாக திறக்கப்பட்ட உணவகம் இரவு உணவு அருமையாக இருக்கும்,general_quirky,recommendation_locations
+இன்று எனக்கு நிறைய சந்திப்புகள் இருந்தன,general_quirky,calendar_query
+நீங்கள் எங்கிருந்து வருகிறீர்கள்,general_quirky,qa_factoid
+இன்று வானிலை வெயிலாக உள்ளது,general_quirky,weather_query
+வேக்கி வேக்கி முட்டைகள் மற்றும் பேக்கி,general_quirky,cooking_recipe
+என்ன நடக்கிறது,general_quirky,recommendation_events
+நான் சனிக்கிழமை மதுக்கடை அழைக்கப்பட்டேன்,general_quirky,weather_query
+இந்தியா பற்றி எனக்கு ஏதாவது சொல்லுங்கள்,general_quirky,qa_factoid
+போட்டிப் பந்தயங்கள்,general_quirky,news_query
+ஏய் என்ன சில நல்ல திரைப்படங்கள் விரைவில் வெளிவருகின்றன,general_quirky,recommendation_movies
+wikipedia தலைப்புகள்,general_quirky,news_query
+என்ன விஷயம்,general_quirky,general_greet
+கைபேசி,general_quirky,email_querycontact
+மழையில் நனைந்தேன்,general_quirky,weather_query
+பேஷன்,general_quirky,play_radio
+எனக்கு பதில்கள் கிடைக்கும்,general_quirky,recommendation_locations
+இன்று எனது ஏமாற்று நாளாகக் குறிக்கப்பட வேண்டும்,calendar_set,general_quirky
+சுசீலா பற்றி சொல்லுங்கள்,general_quirky,qa_factoid
+என்ன நடக்கிறது என்,recommendation_events,calendar_query
+இந்த நேரம் நான் என்ன செய்தேன்,general_quirky,calendar_query
+பிரபஞ்சம்,general_quirky,qa_factoid
+திருச்சியில் பொருத்தமான நேரங்களில் வெப்பமூட்டும் அளவுகள்,general_quirky,weather_query
+சமையல்,cooking_query,cooking_recipe
+முன்னறிவிப்பு விகிதங்கள்,general_quirky,weather_query
+மளிகை கடையில் தேவையான பொருட்கள்,general_quirky,recommendation_locations
+எப்படி நடக்கிறது,general_quirky,news_query
+விண்வெளி ஆராய்ச்சி,general_quirky,qa_definition
+புத்தகங்கள்,general_quirky,play_audiobook
+பிரபலங்கள் பற்றி கிசுகிசுத்தல்,general_quirky,news_query
+என்னுடைய தினசரி மாலை ஐந்து மணி அழைப்பை ரத்து செய்,calendar_remove,alarm_remove
+அது எப்போது,general_quirky,datetime_query
+நாளை இரவு ஒன்பது மணிக்கு ராஜா உடன் ஒரு சந்திப்பைச் சேர்த்துள்ளீர்களா,calendar_query,calendar_set
+என் முதலாளியுடனான சந்திப்பு அடுத்த வாரத்தில் எப்போது,calendar_query,calendar_set
+நிகழ்வுகளில் அடுத்து என்ன செய்ய வேண்டும்,calendar_query,recommendation_events
+என் நண்பர் ராஜாவின் வணிக திறப்பு விழா தேதியை சொல்லுங்கள்,calendar_query,calendar_set
+நான் நாளை என்ன திட்டமிட்டுள்ளேன் நான் ரத்து செய்ய வேண்டும்,calendar_remove,calendar_query
+திருமணம் எப்போது,calendar_query,qa_factoid
+இருவத்தி ஏழு மார்ச் இரண்டாயிரத்தி பதினேழு மூன்றாவது நிகழ்வைச் சரிபார்க்கவும்,calendar_query,calendar_set
+எனது தற்போதைய எச்சரிக்கைகள் என்ன,calendar_query,news_query
+நேற்றைய சந்திப்பில் என்ன கிடைத்தது,calendar_query,email_query
+குக்கீஸ்காக ஐந்து நிமிடங்களுக்கு டைமரை அமைக்கவும்,calendar_set,alarm_set
+வரவிருக்கிற எல்லா கூட்டங்களையும் பட்டியலிடு,calendar_set,calendar_query
+திங்கட்கிழமை நான் என்ன செய்ய வேண்டும்,calendar_query,cooking_recipe
+நிகழ்வு பேஸ்பால் பயிற்சி இன்றிரவு மாலை ஐந்து மணி,calendar_set,calendar_query
+ஒவ்வொரு முப்பது நிமிடங்களுக்கும் தேர்தல் குறித்த புதுப்பிப்பை எனக்கு வழங்கவும்,calendar_set,news_query
+நவம்பர் இருபதில் என்ன,calendar_query,datetime_query
+நிகழ்ச்சியைப் பற்றி நான் என்ன தெரிந்து கொள்ள வேண்டும்,calendar_query,general_quirky
+இன்றிரவு தியேட்டரில் யார் ஏன் இருக்கிறார்கள்,recommendation_events,calendar_query
+பிப்ரவரி பதினான்காம் தேதி உணவகத்தில் இரவு உணவு முன்பதிவு செய்யுங்கள்,calendar_set,transport_ticket
+இந்த வார இறுதியில் என்ன நடக்கிறது,calendar_query,recommendation_events
+இந்த வாரம் குப்பை எடுக்கும் வாரம்,calendar_query,weather_query
+என்னுடைய சந்திப்பு எப்போது,calendar_set,calendar_query
+சந்திப்பு எனது காலெண்டரைப் புதுப்பிக்கிறது,calendar_set,calendar_query
+நாளை தொடர் வண்டிகள் எப்போது இயக்கப்படுகின்றன,calendar_query,transport_query
+செவ்வாய்க் கிழமை இரவு கச்சேரி பற்றிய தகவலை எனக்குக் கொடுக்கவும்,calendar_query,general_quirky
+நான் தினமும் காலை ஐந்து மணிக்கு எழுந்திருக்க வேண்டும் என்று ஒரு நினைவூட்டலை அமைக்கவும்,alarm_set,calendar_set
+மரக்காணம் கச்சேரி பற்றி மேலும்,calendar_query,general_quirky
+நாளைய சந்திப்பை என்னுடைய காலண்டரில் சேர்த்தீர்களா,calendar_query,calendar_set
+இந்த வாரம் ஒரு ஊதிய வாரமாகும்,calendar_query,weather_query
+இன்று ஆறு நாற்பத்தைந்து எ. ம்க்கு என்ன செய்தி,calendar_query,news_query
+முத்து குமார் எப்போது கேரளாவுக்கு வருகிறார்,calendar_query,qa_factoid
+நான் ஒரு சந்திப்பிற்கு தயாராக வேண்டும்,calendar_query,calendar_set
+இந்த நாளுக்குப் பிறகு இரண்டு நாள் எனது விடுமுறை என்று கொடி,calendar_set,calendar_query
+என்னுடைய பட்டியலில் ஏதேனும் நினைவூட்டல்கள் உள்ளதா,calendar_query,lists_query
+காலண்டர் நிகழ்வு தவறானது,calendar_query,calendar_set
+மழை பெய்யக்கூடும் என்பதால் என் ரெயின் கோட் எடுக்க எனக்கு நினைவூட்டு,calendar_set,weather_query
+தயவு செய்து என் குடையை எடுக்கச் சொல்லு ஏனென்றால் இன்று அது மிகவும் சூடாக இருக்கு,calendar_set,weather_query
+விவரங்கள்,calendar_query,qa_definition
+அடுத்த ஒரு வாரத்திலுள்ள அனைத்து நிகழ்வுகளையும் எனக்கு அறிவிக்கவும்,calendar_set,calendar_remove
+ஜான் திருமண ஆண்டுவிழா,calendar_set,calendar_query
+ஜூலை மூன்று காலண்டரில் வெறுமையாக்கு,calendar_remove,calendar_query
+திறந்த ஐஹார்ட்ராடியோ ரோவ் தி பாறை,play_radio,play_audiobook
+இசைமினி டாட் காம்,play_radio,play_music
+மெட்டுகள் விளையாடு,play_radio,play_music
+எத்தனை புதிய எபிசோடுகள் எனது ஸ்போர்ட்ஸ் பாட்காஸ்ட்களில் உள்ளன நான் இதுவரை கேட்கவில்லை,play_radio,play_podcasts
+ஆர்.ஜே. பாலாஜியின் ராஜா கிராஸ் டாக் என்ற அத்தியாயத்தை போடவும்,play_radio,play_podcasts
+சரி கூகுள் ஏ. ஆர். ரஹுமான் பாடலை தொடங்க முடியுமா,play_radio,play_music
+டி.இமானின் வெண்ணிலவே வெண்ணிலவே விண்ணை தாண்டி வருவாயா பாடலை போடவும்,play_radio,play_music
+இன்று காலை எந்த நிலையங்களில் நல்ல இசை ஒலிக்கிறது,play_radio,music_query
+மும்பையின் மாஃபியா குயின்ஸ் ஏழாவது அத்தியாயத்தைத் தொடங்குங்கள்,play_audiobook,play_podcasts
+ஆடியோவை இடைநிறுத்த முடியுமா,play_audiobook,audio_volume_mute
+த சர்க்கில் பிளே பண்ணு,play_audiobook,play_music
+ஐந்து நிமிடம் ஓய்வு எடுக்கலாம்,play_audiobook,general_quirky
+கூகுள் செவ்வாய் கிரகம் பாடலை கேளுங்கள்,play_audiobook,play_music
+நான்காவது அத்தியாயத்திலிருந்து விஷ்ணுபுரம் படிக்க ஆரம்பிக்கவும்,play_audiobook,play_podcasts
+முஸ்தப்பா முஸ்தப்பா பாடலை போடவும்,play_audiobook,play_music
+வெள்ளை மதுவாக மாற்றுவதற்கு என்ன மூலப்பொருளைப் பயன்படுத்தலாம்,cooking_recipe,qa_definition
+எனக்கு உணவுகள் கொடுங்கள்,cooking_recipe,takeaway_order
+நான் எப்படி குக்கீகள் உருவாக்குவது,cooking_recipe,general_quirky
+ஒரு குவார்ட்டரில் எத்தனை கோப்பைகள் உள்ளன,cooking_recipe,qa_factoid
+பசையம் இல்லாதது மெனுக்கள் பற்றி தேடவும்,cooking_recipe,play_radio
+எனக்கு இரவு உணவிற்கு ரசம் பற்றி சில யோசனைகள் தேவை,cooking_recipe,general_quirky
+மேலும் கருத்துகள் இல்லை,cooking_recipe,general_quirky
+சிறந்த செஸ் விளையாட்டைப் பற்றி என்ன இருக்கிறது,play_game,calendar_query
+தனித்த பாடல்கள்,play_game,play_music
+புதிர்,play_game,general_quirky
+கிள்ளிதத்து ஓபன் செய்,play_game,iot_cleaning
+சரிபார்ப்பாளர்கள்,play_game,email_query
+அந்த இசைக்கு பெயர்,play_game,music_query
+அடுத்த வாரம் சென்னை பயணத்தை ரத்து செய்ய விரும்புகிறேன்,lists_remove,calendar_remove
+என் கட்சி ஷாப்பிங் பட்டியலில் வோட்கா சேர்க்கவும்,lists_query,lists_createoradd
+அது பார்த்ததைப் பொறுத்தது,lists_remove,general_quirky
+பட்டியல் செய்யவும்,lists_createoradd,lists_query
+எந்தெந்த மளிகைக் கடைகளின் பட்டியலை வைத்திருக்கிறேன்,lists_query,recommendation_locations
+கடைசியாக பதிவேற்றிய பட்டியலை எனக்கு அனுப்பு,lists_query,lists_remove
+ஒரு பிளேலிஸ்ட்டைச் சொல்,music_query,play_music
+பட்டியலில் உலர் என்ற முன்னொட்டுடன் அனைத்து உணவுப் பொருட்களும் இருக்கக்கூடாது,lists_remove,lists_query
+என் பட்டியலை உருவாக்குங்கள்,lists_query,lists_createoradd
+கூகிள் மொழிபெயர்,lists_query,qa_definition
+இன்று நான் செய்ய வேண்டிய பட்டியலில் மளிகைப் பொருட்களை வாங்கவும்,lists_createoradd,lists_query
+நான் ஒரு ஷாப்பிங் பட்டியலை உருவாக்குகிறேன்,lists_query,lists_createoradd
+எனக்கு இந்தப் பட்டியல் இனி வேண்டாம்,lists_remove,lists_query
+மேலும் சோப்பு ஆர்டர் செய்ய எனக்கு நினைவூட்டு,lists_createoradd,calendar_set
+கடைசியாக விளையாடிய பாடலை அகற்று,lists_remove,play_music
+பால் கடையில் பொருட்கள் வாங்குதல் பட்டியல்,lists_remove,lists_createoradd
+எனக்கு முட்டை வேண்டாம்,lists_remove,cooking_recipe
+கிடைக்கக்கூடியவற்றை பட்டியலிடுங்கள்,lists_query,lists_createoradd
+எனது சுகாதார திட்டமிடல்,lists_query,calendar_query
+பிடித்தது,play_podcasts,general_quirky
+தயவுசெய்து முன் செல்லுங்கள்,play_podcasts,calendar_set
+என்னுடைய இசை பட்டியல்,play_music,lists_query
+முன்னாடி,play_podcasts,weather_query
+கதை கேட்கும் நேரம்,play_podcasts,play_music
+மிகவும் தெளிவான மற்றும் பொருள் சார்ந்த,play_podcasts,qa_definition
+ஹிப் ஹாப் தமிழா,play_podcasts,play_music
+அகில இந்திய வானொலி ஏர் தமிழ் தற்போதைய எபிசோடை போடு,play_podcasts,play_radio
+பெருநகர திரையரங்கில் என்ன கண்காட்சிகள் அல்லது நிகழ்ச்சிகள் திட்டமிடப்பட்டுள்ளன,recommendation_events,recommendation_movies
+எனது பகுதியில் இந்தியன் உணவுக்காக நான் எங்கு செல்ல வேண்டும்,recommendation_locations,takeaway_query
+காந்தி பூங்காவிற்குச் செல்லும்போது செய்ய வேண்டிய பட்டியலை உருவாக்கவும்,recommendation_events,lists_createoradd
+நான் யெல்லோஸ்டோன் தேசிய பூங்காவிற்கு வருகை தரும்போது நான் செய்ய வேண்டிய விஷயங்கள்,recommendation_events,general_quirky
+வாஷிங்டன் டி சி யில் அடுத்த வாரம் எந்த புத்தகக் கண்காட்சி நடைபெறுகிறது,recommendation_events,calendar_query
+சென்னையில் மலிவான நெட்புக்குகளை விற்பவர்,recommendation_locations,qa_factoid
+எந்த கொடிகள் சவாரி செய்வது சிறந்தது,recommendation_events,transport_taxi
+பார்க்கத் தகுந்தது என்ன,recommendation_movies,general_quirky
+ல,recommendation_events,general_quirky
+மிலன் நடக்கும் அனைத்து நிகழ்வுகளையும் எனக்குக் காட்டுங்கள்,recommendation_events,calendar_query
+ஒல்லி நான் எங்கே வெஸ்ட் செஸ்டரில் சில பானங்களை எடுத்துக் கொள்ளலாம்,recommendation_locations,takeaway_query
+பென்டன் ஆர்ஸில் எனக்கு பீட்சா டெலிவரி செய்யும் இடம் தேவை,recommendation_locations,takeaway_query
+ஏய் ஓல்லி நான் புதன்கிழமை புதுடெல்லி தொடர் வண்டியை பெற விரும்புகிறேன்,transport_ticket,transport_query
+மன்ஹாட்டன் தொடர்வண்டி நியூயார்க்,transport_ticket,transport_query
+அடுத்த வியாழக்கிழமைக்கு பிறகு டெல்லிக்கு எனக்கு டிக்கெட் வாங்கித் தரவும்,transport_query,transport_ticket
+தொடர்வண்டி பெட்டி மற்றும் கட்டணம்,transport_ticket,transport_query
+நான் எப்படி பிரகாசத்தை அடைவது,transport_query,email_querycontact
+மும்பைக்கு தொடர்வண்டி பயணச்சீட்டு வாங்குவது எப்படி என்பது பற்றிய தகவலை எனக்கு அனுப்பவும்,transport_query,transport_ticket
+ஆந்திரா தொடர்வண்டி பயணச்சீட்டு,transport_ticket,transport_query
+ஓலாவை அமைக்கவும்,transport_taxi,calendar_set
+மகாபலிபுரம் செல்ல நான் எந்தத் தெருவில் செல்ல வேண்டும்,transport_query,recommendation_events
+சென்னையிலிருந்து திருச்சிக்கு பயணிகள் ரயிலில் என்னை அழைத்துச் செல்லுங்கள்,transport_ticket,transport_query
+சில குறிப்பிட்ட பகுதியில் அகலம் அல்லது குறுகலான சாலை,transport_traffic,recommendation_events
+குரோஷியா பணம் என்ன,qa_currency,qa_factoid
+இந்த மின்தடையின் எதிர்ப்பைக் கணக்கிடுங்கள்,qa_factoid,calendar_set
+கூகிள்,qa_maths,qa_stock
+உலாவல் மையங்கள்,qa_maths,general_quirky
+மின்னஞ்சல் நண்பர்,email_sendemail,email_query
+இன்றிரவு நான் என்ன சமைக்க வேண்டும்,general_quirky,cooking_recipe
+நாம் இறக்கும் போது என்ன நடக்கும் என்று சொல்லுங்கள்,general_quirky,calendar_query
+விவேக்கை விட கவுண்டமணி ஏன் சிறந்த நகைச்சுவை நடிகர் என்று சொல்லு,qa_factoid,general_joke
+இளையராஜா இசையின் பாடல்களை நீங்கள் கேட்கிறீர்களா,music_query,play_music
+ஒரு பாத்திரத்தில் நடிக்கும் நடிகர்,qa_definition,qa_factoid
+இல்லை,qa_factoid,general_quirky
+பொய் சொல்ல முடியுமா,general_quirky,qa_factoid
+மதுரையில் இருந்து சென்னைக்கான தூரத்தைக் கணக்கிடுங்கள்,qa_factoid,transport_query
+சந்தோஷம் சந்தோஷம் வாழ்க்கையில் பாதி பலம்,general_quirky,qa_factoid
+எனது இருப்பிடம் என்ன,general_quirky,lists_query
+இணையத்தில் நீங்கள் சேகரிக்கக்கூடிய அனைத்து தகவல்களுடன் ஜனாதிபதி கென்னடியைக் கொன்றது யார் என்பதற்கான சிறந்த சாத்தியமான விளக்கத்தை எனக்கு வழங்க முடியுமா,qa_factoid,general_quirky
+பின்வரும் கேள்வி ஆசிரியரின் இலக்குகள் மற்றும் செயல்களை பகுப்பாய்வு செய்யும்படி கேட்கிறது,qa_factoid,general_quirky
+சிறந்த பரத நாட்டியக் கலைஞர்கள் யார்,qa_factoid,music_query
+சூப்பர் மரியோ சகோதரர்களின் முதல் முதலாளி யார் இந்தக் கேள்விக்கு பதிலளிக்கவும்,general_quirky,email_sendemail
+சொற்களை வரையறுக்கும் போது சொற்களஞ்சியம் கொடுக்கவும் மற்றும் அதை தெளிவுபடுத்த ஒரு வாக்கியத்தில் பயன்படுத்தவும்,general_quirky,qa_definition
+எல்லா நேரத்திலும் முதல் ஐந்து இடத்தில் இருப்பவர்கள் என் எச் எல் கோல் அடிப்பவர்கள்,general_quirky,qa_factoid
+மோடி ஒப்புதல் மதிப்பீடு என்ன,qa_factoid,news_query
+கணக்குப் பிரச்சினையை சால்வ் பண்ணு,qa_maths,news_query
+கடந்த வாரம் சென்னை வானிலைக்கும் நாஸ்டாக் விலைக்கும் தொடர்பு உள்ளதா,general_quirky,weather_query
+வானம் ஏன் நீலமா இருக்கு,qa_factoid,iot_hue_lightchange
+உலகம் எப்போது முடிவுக்கு வரும்,general_quirky,qa_factoid
+ஜெல்லோ ஷாட்ஸ் கலோரி இல்லாததா,qa_factoid,general_quirky
+அடுத்த சுற்றுப்பயணம் எப்போது,general_quirky,qa_factoid
+இன்று உலகில் நடந்த மிகவும் விசித்திரமான ஏதோ ஒன்றைச் சொல்லுங்கள்,general_quirky,news_query
+ஐந்து கிலோமீட்டரில் எத்தனை மைல்கள்,qa_maths,qa_factoid
+நரேந்தர மோடி இப்போது என்ன செய்து கொண்டிருக்கிறார்,qa_factoid,news_query
+எனக்கு தகவல் தேடுங்கள்,qa_definition,qa_factoid
+எந்த மதம் மிகவும் உண்மையானது,general_quirky,qa_factoid
+நான் இரண்டு குழந்தைகளை பிஸியாக வைத்திருக்க வேண்டும் என்ன செய்வது என்று சொல்லுங்கள்,general_quirky,calendar_query
+டாலருக்கான மாற்று விகிதத்தை ரூபாயில் தர முடியுமா,qa_factoid,qa_currency
+சூரிய சக்தியுடன் கூடிய தோட்ட பங்குகள் பற்றி கூறுங்கள்,qa_definition,qa_stock
+என்னிடம் ஏதேனும் புதிய டிண்டர் போட்டிகள் உள்ளதா,calendar_query,news_query
+ஆழ்குழாய் என்றால் என்ன,qa_factoid,qa_definition
+குளோட் என்ன வகையான பேண்ட்,qa_factoid,music_query
+விக்கிபீடியாவில் முயற்சிக்கவும்,qa_definition,qa_factoid
+என் ஆலோசகரை கேளுங்கள்,qa_stock,general_quirky
+இடங்களின் சரியான இடத்தைக் கண்டறியவும்,recommendation_locations,transport_query
+ஒரு அடியில் எத்தனை அங்குலங்கள் இருக்கு,qa_maths,qa_factoid
+ஆறு கழித்தல் நான்கு என்றால் என்ன,qa_maths,qa_definition
+சுதந்திர சிலை எப்போது செய்யப்பட்டது,qa_factoid,calendar_query
+தற்போதைய அரசியல் நிலையை விவரிக்கவும்,qa_factoid,qa_definition
+ஒரு வார்த்தையில் உங்களை வரையறுக்கவும்,general_quirky,qa_definition
+இளஞ்சிவப்பு ஒரு புதிய ஆல்பத்தை பதிவு செய்கிறது,qa_factoid,play_music
+வோக்ஸ்வாகன் கோல்ஃப் கார் எப்படி இருக்கும்,qa_definition,weather_query
+இரண்டாயிரத்து பதினேழில் சிறந்த ஸ்மார்ட்போன் இது,qa_factoid,general_quirky
+குறைந்த செலவில் விமானம் இல்லாமல் பாலிக்கு செல்வது எப்படி என்று சொல்லுங்கள்.,general_quirky,transport_query
+விளக்கவும்,qa_definition,general_quirky
+புவியீர்ப்பு எவ்வாறு செயல்படுகிறது என்பதை எனக்கு விளக்கவும்,qa_factoid,general_quirky
+லேப்டாப் சர்க்கியூட் எவளவு என்பதை தெரிந்துகொள்,qa_definition,qa_factoid
+நான் இயற்கையான கோதுமை எங்கே பெறுவது,recommendation_locations,general_quirky
+மோடியை தேர்தலில் வெற்றிபெறச் செய்ததற்கான காரணம் என்ன,general_quirky,news_query
+பூகம்ப கணிப்பு,general_quirky,weather_query
+பிராய்லர் என்பது என்ன என்று விலக்கு,qa_definition,qa_factoid
+நியதியின் விளக்கத்தில் எத்தனை மெகா பிக்சல்கள் பட்டியலிடப்பட்டுள்ளன,qa_factoid,email_query
+மகர ராசியினர் என்று சில பிரபலங்கள் என்னை கண்டுபிடிக்கவும்,qa_factoid,general_quirky
+அது ஒரு நுகர்வோர் பொருள் என்றால் வாடிக்கையாளர் கருத்து என்ன,general_quirky,social_post
+நாசாவால் ஏவப்பட்ட முதல் செயற்கைக்கோள் எது,qa_factoid,play_music
+இந்த வாரம் மோடி என்ன செய்தார்,qa_factoid,news_query
+ஒரு மூலம் என்ன,qa_definition,qa_maths
+நியூயார்க்கில் இருந்து ஜப்பானுக்கு எவ்வளவு தூரம்,transport_query,qa_factoid
+எந்த ஆப்பிள் எற்றுமதி ஆனது,qa_stock,qa_factoid
+பூஜ்ஜியத்திலிருந்து ஐந்து வரையிலான அதிவேக செயல்பாட்டின் நெருக்கமான ஒருங்கிணைப்பைக் கணக்கிடுங்கள்,qa_factoid,audio_volume_mute
+ப்ரெக்ஸிட் எப்படிப் பாதிக்கப் போகிறது என்று சொல்லுங்கள் நீண்ட மற்றும் நடுத்தர கால குடிமக்கள்,qa_factoid,news_query
+இது என்ன விஷயம்,qa_definition,general_greet
+என் அம்மா கடைசியாக என்ன சொன்னாள்,social_query,email_querycontact
+வார இறுதி யில் இருந்து அரவிந்த் யின் ஃபேச்புக் ல் இருந்து எனக்கு புதுப்பிப்புகளைப் தெரிவியுங்கள்,social_query,transport_ticket
+எனது முகநூலில் இருந்து புதிய கருத்துகளைக் கண்டறியவும்,social_query,social_post
+தினத்தந்தியின் கடைசி ட்வீட்டைப் படியுங்கள்,social_query,social_post
+இந்த கட்டுரை மிகவும் அருமையாக உள்ளது எனக்காக முகநூல் இணைப்பை பகிர்ந்து கொள்ள முடியுமா,social_post,music_likeness
+யூடியூப்பில் ஒரு வீடியோவை ஒளிபரப்புங்கள்,social_post,general_quirky
+எனது உறவினர்களின் புகைப்படங்களின் அடிப்படையில் அவர்கள் இருந்த இடங்களின் பட்டியலை எனக்குக் காட்டு,social_query,calendar_query
+பின்தொடர்பவர்களின் மொத்த எண்ணிக்கை உட்பட எனது ட்விட்டர் கைப்பிடி சுயவிவரத்தின் விவரங்களை எனக்குத் தரவும்,social_query,qa_factoid
+ஏதேனும் புதிய நிலை புதுப்பிப்புகள் இருந்தால் தயவுசெய்து எனக்குத் தெரிவிக்கவும்,social_query,news_query
+முகநூலை உருவாக்கி அமெரிக்கா நாட்டுக்கு பிறந்த நாள் வாழ்த்துகள்,social_post,calendar_set
+வோடஃபோன் நான் மகிழ்ச்சியடையவில்லை தயவுசெய்து எனக்கு உதவுங்கள்,social_post,general_quirky
+அவர்களின் வரிகள் மிக நீளமாக இருந்தன என்று சொல்லுங்கள்,social_post,qa_factoid
+எனக்கு ஒரு தொட்டி வேண்டும்,general_quirky,lists_createoradd
+நான் இன்னும் நிறுத்தி வைக்கப்பட்டுள்ளேன் என்று காம்காஸ்டிடம் சொல்லுங்கள்,social_post,play_podcasts
+மீண்டும் மின்சாரம் துண்டிக்கப்பட்டதை தமிழ்நாடு மின்சார வாரியத்திற்கு தெரியப்படுத்துங்கள்,social_post,calendar_set
+இந்த நிறுவனத்தில் ட்வீட் செய்ய எனக்கு நினைவூட்டுங்கள்,calendar_set,social_post
+நான் வேடிக்கையாக இருக்கிறேன் டும்பலர்க்கு இடுகை,social_post,general_quirky
+நிலைமையை நிவர்த்தி செய்யவும்,general_quirky,social_post
+எனது மிக சமீபத்திய மின்னஞ்சலைப் திறந்து பதில்,email_sendemail,email_query
+இந்த மின்னஞ்சலை கான்டக்ட் இல் சேமிக்கவும்,email_addcontact,email_sendemail
+அஷ்மித் தனது சமீபத்திய தொழில்நுட்ப தலைப்புகளை அனுப்பவும்,email_sendemail,news_query
+மேத்யூஸ் காலக்கெடு வைத் தேடுங்கள்,email_query,general_quirky
+இந்த புதிய மின்னஞ்சல் என் தொடர்புகளுக்கு சேர்க்கப்பட வேண்டும் என்று நான் விரும்புகிறேன்,email_sendemail,email_addcontact
+திறந்த பதில்,email_sendemail,qa_maths
+பாப் பிரான்சில் வாழ்கிறார்,email_querycontact,qa_factoid
+நேற்று முதலாளி பற்றி மின்னஞ்சல் அனுப்ப யார் சொல்லுங்கள்,email_query,email_sendemail
+என் தேர்வுகள் பற்றி கிளினிக் என்ன சொன்னது,email_query,general_quirky
+சொல் பிருத்வி ராஜ்,email_sendemail,qa_factoid
+என்னிடம் என்ன புதிய செய்திகள் உள்ளன,email_query,news_query
+புதிய முகவரி,email_sendemail,email_querycontact
+நான் வெள்ளிக்கிழமை சேர்த்த பில்லைக்கான புதிய மின்னஞ்சல் முகவரியைக் கண்டறியவும்,email_query,email_sendemail
+இது எனது முதலாளியின் சரியான பகுதி குறியீடுதானா,email_querycontact,qa_factoid
+மூன்று மாதங்களாக நான் பேசாத தொடர்புகளை நீக்கவும்,email_querycontact,lists_remove
+தொடர்புக்கான மின்னஞ்சல் தேடு,email_query,email_sendemail
+தொடர்பு கண்டுபிடிக்க,email_query,email_querycontact
+நான் சமீபத்தில் யாருக்கு மின்னஞ்சல் அனுப்பினேன்,email_query,email_sendemail
+பி. ஏ. கல்கி,email_sendemail,news_query
+கான்டாக்ட்ஸ் சேமிக்கவும்,email_addcontact,music_likeness
+எனக்கு எத்தனை படிக்காத செய்திகள் வந்துள்ளன,email_query,news_query
+பெர்ட் இன்று என்னை எழுதினார்,email_query,general_quirky
+give me the status on my available memory,general_quirky,takeaway_query
+what's with my dinner order,takeaway_query,general_quirky
+put on cannibal queen,play_music,play_radio
+loop this track,music_settings,play_music
+hey hey,general_greet,general_quirky
+did i set an alarm to wake up in the morning,alarm_query,alarm_set
+what's happening in america,news_query,recommendation_events
+change my room lights so that i can get a good sleep,iot_hue_lightchange,iot_hue_lightoff
+by proper formula,weather_query,qa_maths
+its very dangerous one,weather_query,general_quirky
+who is leading the formula one race right now,news_query,qa_factoid
+turn off any morning alarms after friday,alarm_remove,alarm_query
+phones,alarm_remove,general_quirky
+what are the lyrics to the song i will always love you by dolly parton,music_query,music_likeness
+never ever play me any country,music_dislikeness,play_game
+can you suggest me a healthy foods for dinner,cooking_recipe,general_quirky
+what is the time in india when the time in us is twelve p. m.,datetime_convert,datetime_query
+hey,general_greet,general_quirky
+i want to listen to soft rock,play_music,play_radio
+am or p. m.,alarm_query,play_radio
+is it possible for you to provide the likes of my music,music_query,general_quirky
+my favorite singer is shakira,music_likeness,music_query
+save the information which is provided by aman on this song,music_likeness,calendar_query
+please shut off,audio_volume_mute,iot_hue_lightoff
+set the mood please,iot_hue_lightchange,general_quirky
+i am forever hip hop,music_likeness,general_quirky
+what is the seattle city council doing about homelessness,news_query,qa_factoid
+power off the current,iot_hue_lightoff,iot_wemo_off
+did the yankees win last night,news_query,qa_factoid
+listen to this song,music_query,play_music
+please remove any alarms that i have set,alarm_remove,alarm_query
+are there any new videos on the youtube for new york times,news_query,general_quirky
+i love hip hop,music_likeness,general_quirky
+nighttime mode,iot_hue_lightdim,audio_volume_mute
+next alarm,alarm_query,alarm_set
+i like jazz you should know,music_likeness,general_quirky
+please check my playlist,music_likeness,play_music
+how to repeat the song,music_query,music_settings
+go to sleep,audio_volume_mute,iot_hue_lightoff
+night time,general_quirky,datetime_query
+get me takeaway food,takeaway_order,takeaway_query
+slow the volume speaker,audio_volume_down,audio_volume_up
+what person produced the song that is on the radio,music_query,play_radio
+alert me in three hours,alarm_set,calendar_set
+indie,play_music,qa_factoid
+i want to know who is at the top of the english premier league at the moment,news_query,qa_factoid
+what's the best day next week to go out for pizza,datetime_query,calendar_query
+load spotify,play_music,play_radio
+please do not respond,audio_volume_mute,email_sendemail
+open the internet,takeaway_order,qa_factoid
+should i dress in layers today,weather_query,general_quirky
+tell me which catering packages are available,takeaway_query,general_quirky
+when is trumps next press conference,news_query,qa_factoid
+when is sunset,qa_factoid,weather_query
+do you know about this lyrics,music_query,general_quirky
+show us red,iot_hue_lightchange,play_radio
+d. e. a. guam prescription drug abuse on the rise,news_query,qa_definition
+what's new on itunes,music_query,news_query
+get rid of the five p. m. alarm,alarm_remove,alarm_set
+please let me know the morning alarm time for weekdays,alarm_query,alarm_set
+thanks to ally for the photos,general_quirky,social_post
+did ben and jen get back together,news_query,general_quirky
+assistant shuffle entire library,play_music,music_settings
+report alarm settings,alarm_query,alarm_set
+should i pick up some defrosting salt at the store,weather_query,qa_stock
+tap start and then select settings,alarm_query,play_music
+ricky matin,play_music,qa_factoid
+orevena voice recorder let me the system page is where to save songs,play_music,music_likeness
+audio on,audio_volume_up,play_audiobook
+alarm clock,datetime_query,alarm_set
+meaning of a particular word,general_quirky,qa_definition
+international trade and business market,news_query,social_post
+open clock,alarm_set,datetime_query
+do you want to hear what have happened today,general_quirky,news_query
+it would be great to dinner in this new opened restaurant downtown,general_quirky,recommendation_locations
+where are you from,general_quirky,recommendation_locations
+the weather is sunny today,general_quirky,weather_query
+how is the day today,general_quirky,datetime_query
+wakey wakey eggs and bakey,general_quirky,cooking_recipe
+what's been going on,general_quirky,calendar_query
+i got invited to the pub on saturday,general_quirky,calendar_set
+tell me something about america,general_quirky,qa_factoid
+hey what are some good movies coming out soon,general_quirky,recommendation_movies
+when i want it to take down notes,general_quirky,audio_volume_down
+wikipedia topics,general_quirky,news_query
+what's up,general_quirky,general_greet
+breeds of dog that are most hypoallergenic,general_quirky,qa_factoid
+mobile,general_quirky,recommendation_locations
+i got drenched in the rain,general_quirky,weather_query
+fashion,general_quirky,qa_factoid
+today needs to be marked as my cheat day,calendar_set,general_quirky
+what i did at this time,general_quirky,datetime_query
+the cosmos,general_quirky,qa_factoid
+heating levels at what times in the apt,general_quirky,news_query
+cooking,cooking_query,cooking_recipe
+forecast rates,general_quirky,weather_query
+ingredients needed at grocery store,general_quirky,cooking_recipe
+space research,general_quirky,qa_factoid
+books,general_quirky,play_audiobook
+gossiping about celebrities,general_quirky,news_query
+when is it,general_quirky,datetime_query
+have you added a meeting with tom tomorrow at nine p. m.,calendar_query,calendar_set
+latest events,calendar_query,recommendation_events
+when is that meeting with my boss next week,calendar_query,calendar_set
+four p. m.,calendar_set,play_radio
+tell me the date of inauguration of my friend sams business,calendar_query,general_quirky
+what do i have scheduled for tomorrow i need to cancel,calendar_remove,calendar_query
+please check third event of twenty second of march twenty seventeen,calendar_query,datetime_query
+remember to fix a meeting between me and the players tomorrow evening by seven,calendar_set,calendar_query
+what are my current alerts,calendar_query,alarm_query
+up coming events,calendar_query,recommendation_events
+when is the bill cycle,calendar_query,qa_factoid
+set a timer for five minutes for cookies,calendar_set,cooking_recipe
+list out the upcoming meeting,calendar_set,calendar_query
+i have a flight to take on the fifteenth,calendar_set,iot_hue_lightchange
+delete grocery shopping from my saturday schedule,calendar_remove,lists_remove
+what happened between the second and the fifteenth,news_query,datetime_query
+please give me an update on the election every thirty minutes,calendar_set,news_query
+what is on november twenty,calendar_query,datetime_query
+who and why is on at the theater tonight,recommendation_events,recommendation_movies
+on february fourteenth make dinner reservations at the restaurant,calendar_set,recommendation_locations
+what is happening this weekend,calendar_query,recommendation_events
+is this week trash pickup week,calendar_query,takeaway_query
+when is my meeting,calendar_set,calendar_query
+olly email my appointments to reschedule,email_sendemail,calendar_query
+when are the trains running tomorrow,calendar_query,transport_query
+set a reminder i need to wake up at five am every morning,alarm_set,calendar_set
+more about the concert in street pete,calendar_query,general_quirky
+did you add tomorrow's meeting to my calendar,calendar_query,calendar_set
+what's the news for six hundred and forty five am today,calendar_query,news_query
+what were the highlights from this evening's soccer match,calendar_query,social_query
+when is bruno mars coming to sacramento,calendar_query,qa_factoid
+i needed to prepare for a meeting,calendar_query,cooking_recipe
+flag two day after this day as my holiday,calendar_set,general_quirky
+searching for recent happenings on the particular dates,recommendation_events,news_query
+i want you to remind me to take my rain coat because it may rain,calendar_set,weather_query
+please tell me to take my umbrella because it will be very hot today,calendar_set,weather_query
+when are holiday in current month,calendar_query,datetime_query
+make blank on july three calendar,calendar_remove,calendar_set
+any meeting on friday,calendar_query,calendar_set
+shoutcast dot com,play_radio,weather_query
+play tunes,play_radio,play_music
+how many of my sports podcasts have new episodes i have not listened to yet,play_radio,play_podcasts
+please play popular music on pandora,play_radio,play_music
+play news in f. m.,play_radio,news_query
+play the neal brennan episode of wait wait don't tell me,play_radio,play_podcasts
+what stations are playing good music this morning,play_radio,music_query
+start chapter seven of alma,play_audiobook,qa_factoid
+play the circle,play_audiobook,play_music
+listen to the martian from downpour,play_audiobook,play_music
+please play back some important points summary,play_audiobook,play_radio
+how many cups are in a quart,cooking_recipe,qa_factoid
+search for gluten free menus,cooking_recipe,takeaway_order
+i need some ideas for dinner that are mexican,cooking_recipe,takeaway_order
+no more comments,cooking_recipe,general_quirky
+lets solve the puzzle,play_game,general_quirky
+open papa pear saga,play_game,takeaway_order
+can you do name that tune,play_game,play_radio
+let us play millionaires,play_game,play_music
+i'd like to cancel the trip to vegas next week,lists_remove,calendar_remove
+add vodka to my party shopping list,lists_query,lists_createoradd
+it's depend pon the seen,lists_remove,iot_hue_lighton
+which grocery stores have i mad a list with,lists_query,recommendation_locations
+send me the last list uploaded,lists_query,play_podcasts
+tell me a play list,music_query,lists_query
+google translate,lists_query,qa_definition
+do i have a list of contacts for the party i'm planning,lists_query,calendar_query
+open lists remove list,lists_remove,lists_query
+rearrange that off the list,lists_remove,lists_query
+we're out of paint so take bathroom painting off the list,lists_remove,general_quirky
+remind me to order more soap,lists_createoradd,calendar_set
+i don't want eggs,lists_remove,cooking_recipe
+my health planning,lists_query,play_radio
+favorite,play_podcasts,music_likeness
+rewind button,play_podcasts,play_audiobook
+much more clearer and subject oriented,play_podcasts,general_quirky
+short and simple,play_podcasts,weather_query
+what exhibits or shows are scheduled at the metropolitan theater,recommendation_events,calendar_query
+where should i go for mexican food in my area,recommendation_locations,recommendation_events
+i need some sushi what's closest,recommendation_locations,takeaway_order
+where is the food festival tonight,recommendation_events,calendar_query
+make a to do list while visiting the yellow stone national park,recommendation_events,iot_hue_lightchange
+which things should i do when i visit the yellowstone national park,recommendation_events,qa_factoid
+who sells the cheapest netbooks in south austin,recommendation_locations,qa_factoid
+which flags ride is the best,recommendation_events,transport_taxi
+what's worth watching,recommendation_movies,general_quirky
+what's going on in la,recommendation_events,news_query
+tell me what's going on in my city,recommendation_events,general_quirky
+how many grocery stores are located in my neighborhood,recommendation_locations,qa_factoid
+olly where can i got to grab some drinks in west chester,recommendation_locations,recommendation_events
+i need a place that will deliver pizza to me in benton are,recommendation_locations,takeaway_query
+hey olly i want to get trains to manchester on wednesday,transport_ticket,transport_query
+what's the best way to france,transport_query,general_quirky
+get me an amtrak ticket to boston for next thursday the later the better,transport_query,transport_ticket
+coach and fare,transport_ticket,qa_factoid
+how much for a train ticket,transport_query,transport_ticket
+please send me info on how to go about purchasing a train ticket to new york,transport_query,transport_ticket
+get me a ride on the commuter train from nj to ny,transport_ticket,transport_query
+is the road in some particular area wide or narrow,transport_traffic,qa_factoid
+calculate the resistance of this resistor,qa_factoid,qa_definition
+google,qa_maths,qa_definition
+browsing centers,qa_maths,news_query
+what age is britney spears,qa_factoid,general_quirky
+explain to me about what different countries are represented in the book of revelation,general_quirky,qa_factoid
+what should i cook tonight,general_quirky,cooking_recipe
+set up a date for just you and me,general_quirky,calendar_set
+do you hear songs of arrahman music,music_query,play_music
+actor who acts a role,qa_definition,qa_factoid
+none,qa_factoid,play_music
+what is hurricane,qa_definition,news_query
+sum up all the things for me i could do to make myself happier,general_quirky,calendar_remove
+if there were ten easy steps to make myself rich what would they be,general_quirky,cooking_recipe
+what is my location,general_quirky,calendar_query
+with all of the information you can gather on the internet could you please provide me with the best probable explanation of who killed president kennedy,qa_factoid,general_quirky
+the following question asks you to analyze teacher goals and actions intended,qa_factoid,general_quirky
+who are the greatest hip hop artists,qa_factoid,general_quirky
+when defining words give thesaurus and use in a sentence to make it clearer,general_quirky,qa_definition
+who are the top five all time n. h. l. goal scorers,general_quirky,news_query
+what is trump's approval rating,qa_factoid,news_query
+is there a correlation between the weather in beijing and nasdaq prices over the last week,general_quirky,weather_query
+will the world come to an end when,general_quirky,qa_factoid
+are jello shots calorie free,qa_factoid,calendar_query
+when is the next touring,general_quirky,calendar_query
+tell me the most strange thing happening in the world today,general_quirky,news_query
+how many miles in five kilometers,qa_maths,qa_factoid
+what do you know about the statue of liberty,qa_definition,qa_factoid
+find me info on,qa_definition,qa_factoid
+which religion is most true,general_quirky,qa_factoid
+can you give me the exchange rate for dollar in rupees,qa_factoid,qa_currency
+tell me about the solar powered garden stakes,qa_definition,takeaway_query
+show bio of rihana,qa_factoid,general_quirky
+try out in wikipedia,qa_definition,qa_factoid
+ask my adviser,qa_stock,general_quirky
+find the exact location of the places,recommendation_locations,transport_query
+how many inches make one feet,qa_maths,qa_factoid
+describe the current state of politics,qa_factoid,qa_definition
+define yourself in one word,general_quirky,qa_definition
+is pink recording a new album,qa_factoid,music_query
+how would the volkswagen golf car look like,qa_definition,qa_factoid
+which is the best smartphone in two thousand and seventeen,qa_factoid,datetime_query
+tell me how to go bali without airplane with lowest cost option time doesn't matter i have two hundred days travel time and only dollars to spend,general_quirky,transport_query
+explain,qa_definition,general_quirky
+explain to me how gravity works,qa_factoid,general_quirky
+what is the factor that let modi win the election,general_quirky,news_query
+earthquake prediction,general_quirky,news_query
+you were bring an new schemes,general_quirky,news_query
+how many mega pixel is listed in the description of the canon,qa_factoid,qa_definition
+find me some celebrities that are capricorns,qa_factoid,general_quirky
+if it is a consumer good then what is the customer feedback,general_quirky,social_post
+which was the first satellite to be launched by nasa,qa_factoid,general_quirky
+what's trump been on about this week,qa_factoid,calendar_query
+tell me how the world began,general_quirky,qa_factoid
+how far is it from new york to japan,transport_query,qa_factoid
+what apple trading at,qa_stock,qa_definition
+calculate a close integral of exponential function from zero to five,qa_factoid,general_quirky
+tell me how brexit is going to affect e. u. citizens in the long and mid terms,qa_factoid,news_query
+what is this thing,qa_definition,calendar_query
+what was the last thing my mom said,social_query,general_quirky
+read me the last tweet from the washington post,social_query,social_post
+broadcast a video in youtube,social_post,general_quirky
+show me a list of places where my relatives have been based on their photos,social_query,qa_factoid
+give me details of my twitter handle profile including the total number of followers,social_query,social_post
+please inform me of any new status updates,social_query,news_query
+i'm unhappy with tesco please help me,social_post,general_quirky
+tell my facebook group that i've arrived,social_post,social_query
+i need a manger,general_quirky,weather_query
+tell comcast i am still on hold,social_post,qa_factoid
+remind me to tweet at this company,calendar_set,social_post
+address the situation,general_quirky,email_querycontact
+email david about the meeting tomorrow david can we have the meeting in the afternoon,email_sendemail,calendar_query
+olly i would like to know about jane's party,general_quirky,email_sendemail
+send an email to mom subject weather body what is the weather like there this week,email_sendemail,weather_query
+send ashmit his latest tech topics available,email_sendemail,news_query
+search matthews deadlines,email_query,news_query
+i would like this new email should be added to my contacts,email_sendemail,email_addcontact
+does bob live in france,email_querycontact,qa_factoid
+tell me who send the email about the boss yesterday,email_query,email_sendemail
+what did the clinic say about my exams,email_query,qa_factoid
+tell bob smith,email_sendemail,qa_factoid
+did my mom send me an email,email_query,email_sendemail
+new address,email_sendemail,email_querycontact
+google find the new email address for bill that i added friday,email_query,email_querycontact
+please delete the contacts that i haven't spoken to in three of months,email_querycontact,lists_remove
+did mike send me an email,email_query,email_sendemail
+search email for contact,email_query,email_sendemail
+find contact,email_query,email_querycontact
+did bert write me today,email_query,general_quirky

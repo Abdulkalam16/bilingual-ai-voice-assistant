@@ -1,0 +1,127 @@
+﻿Actual,Predicted,Sentence
+general_quirky,qa_factoid,எனக்கு கிடைக்கும் நினைவகத்தில் நிலையை கொடுங்கள்
+general_quirky,news_query,நீங்கள் என்ன செய்ய முடியாது
+general_quirky,news_query,இன்று என்ன நடந்தது என்று கேட்க வேண்டுமா
+general_quirky,recommendation_locations,மதுரையில் புதிதாக திறக்கப்பட்ட உணவகம் இரவு உணவு அருமையாக இருக்கும்
+general_quirky,weather_query,ஓலி எப்படி இருக்கிறது
+general_quirky,calendar_query,இன்று எனக்கு நிறைய சந்திப்புகள் இருந்தன
+general_quirky,qa_factoid,நீங்கள் எங்கிருந்து வருகிறீர்கள்
+general_quirky,social_query,இன்று வானிலை வெயிலாக உள்ளது
+general_quirky,qa_currency,ஏய் கூகுள் நான் ஒரு மில்லியன் டாலர் லாட்டரி ஜாக்பாட் அடித்தேன்
+general_quirky,weather_query,இன்று நாள் எப்படி இருக்கிறது
+general_quirky,play_audiobook,வேக்கி வேக்கி முட்டைகள் மற்றும் பேக்கி
+general_quirky,news_query,என்ன நடக்கிறது
+general_quirky,calendar_remove,நான் சனிக்கிழமை மதுக்கடை அழைக்கப்பட்டேன்
+general_quirky,calendar_query,இந்தியா பற்றி எனக்கு ஏதாவது சொல்லுங்கள்
+general_quirky,recommendation_events,போட்டிப் பந்தயங்கள்
+general_quirky,recommendation_movies,ஏய் என்ன சில நல்ல திரைப்படங்கள் விரைவில் வெளிவருகின்றன
+general_quirky,news_query,நான் அந்த குறிப்புகளை எடுக்க விரும்பும் போது
+general_quirky,general_joke,அற்ப விஷயங்கள்
+general_quirky,news_query,wikipedia தலைப்புகள்
+general_quirky,general_greet,என்ன விஷயம்
+general_quirky,weather_query,நான் இன்று ரிலையன்ஸ்க்குச் சென்றேன்
+general_quirky,weather_query,மழையில் நனைந்தேன்
+general_quirky,play_radio,பேஷன்
+general_quirky,takeaway_order,எனக்கு பதில்கள் கிடைக்கும்
+general_quirky,news_query,என் காதலியை நீங்கள் விரும்புகிறீர்களா
+general_quirky,news_query,சுசீலா பற்றி சொல்லுங்கள்
+general_quirky,datetime_query,இந்த நேரம் நான் என்ன செய்தேன்
+general_quirky,qa_factoid,பிரபஞ்சம்
+general_quirky,qa_factoid,திருச்சியில் பொருத்தமான நேரங்களில் வெப்பமூட்டும் அளவுகள்
+general_quirky,weather_query,முன்னறிவிப்பு விகிதங்கள்
+general_quirky,news_query,கார்கள்
+general_quirky,news_query,கூகுள் எஸ்சிஓ பற்றிய சமீபத்திய ஆலோசனை
+general_quirky,recommendation_locations,மளிகை கடையில் தேவையான பொருட்கள்
+general_quirky,general_joke,நீங்கள் மூன்று விஷயங்களைப் பற்றி பேசினால் அவை என்னவாக இருக்கும்
+general_quirky,takeaway_order,விண்வெளி ஆராய்ச்சி
+general_quirky,play_audiobook,புத்தகங்கள்
+general_quirky,news_query,பிரபலங்கள் பற்றி கிசுகிசுத்தல்
+general_quirky,datetime_query,இன்று நான் என்ன செய்கிறேன்
+general_quirky,recommendation_events,இன்றிரவு நான் என்ன சமைக்க வேண்டும்
+general_quirky,calendar_query,நாம் இறக்கும் போது என்ன நடக்கும் என்று சொல்லுங்கள்
+general_quirky,weather_query,சந்தோஷம் சந்தோஷம் வாழ்க்கையில் பாதி பலம்
+general_quirky,weather_query,என்னை பணக்காரனாக்க பத்து எளிய படிகள் இருந்தால் அவை என்னவாக இருக்கும்
+general_quirky,play_music,எனது இருப்பிடம் என்ன
+general_quirky,email_sendemail,சூப்பர் மரியோ சகோதரர்களின் முதல் முதலாளி யார் இந்தக் கேள்விக்கு பதிலளிக்கவும்
+general_quirky,qa_definition,சொற்களை வரையறுக்கும் போது சொற்களஞ்சியம் கொடுக்கவும் மற்றும் அதை தெளிவுபடுத்த ஒரு வாக்கியத்தில் பயன்படுத்தவும்
+general_quirky,qa_stock,எல்லா நேரத்திலும் முதல் ஐந்து இடத்தில் இருப்பவர்கள் என் எச் எல் கோல் அடிப்பவர்கள்
+general_quirky,email_sendemail,இதற்கான பதிலை எப்படி பெறுவது என்று சொல்ல முடியுமா
+general_quirky,news_query,ரோபோட்டிக்ஸின் மூன்று விதிகளைப் பற்றி நீங்கள் என்ன நினைக்கிறீர்கள்
+general_quirky,iot_hue_lightchange,இன்றைய அதிர்ஷ்ட நிறம் சொல்லுங்கள்
+general_quirky,cooking_recipe,எனக்காக ஒரு கவிதையைப் படியுங்கள்
+general_quirky,social_query,கடந்த வாரம் சென்னை வானிலைக்கும் நாஸ்டாக் விலைக்கும் தொடர்பு உள்ளதா
+general_quirky,qa_factoid,என் பெண் தோழி இப்போது எங்கே இருக்கிறாள்
+general_quirky,transport_traffic,அடுத்த சுற்றுப்பயணம் எப்போது
+general_quirky,news_query,இன்று உலகில் நடந்த மிகவும் விசித்திரமான ஏதோ ஒன்றைச் சொல்லுங்கள்
+general_quirky,qa_factoid,நான் சுவிட்சர்லாந்து க்கு இலவசமாக பயணம் செய்ய விரும்புகிறேன் நீங்கள் என்னை அங்கு அழைத்துச் செல்ல முடியுமா
+general_quirky,qa_factoid,எந்த மதம் மிகவும் உண்மையானது
+general_quirky,qa_definition,ஒரு வார்த்தையில் உங்களை வரையறுக்கவும்
+general_quirky,social_post,ஐபேட் ஏர் அம்சங்கள்
+general_quirky,datetime_query,என் ரோபோ எனக்காக என் வேலையைச் செய்ய முடிந்தால் நான் விரும்புகிறேன்
+general_quirky,qa_factoid,மோடியை தேர்தலில் வெற்றிபெறச் செய்ததற்கான காரணம் என்ன
+general_quirky,takeaway_query,பூகம்ப கணிப்பு
+general_quirky,qa_currency,பிராய்லர் எந்த வகையான கருவி மற்றும் நான் அதை எவ்வாறு பயன்படுத்துவது
+general_quirky,social_post,அது ஒரு நுகர்வோர் பொருள் என்றால் வாடிக்கையாளர் கருத்து என்ன
+general_quirky,lists_createoradd,நான் அதை எளிதாக ஒரு சரக்கு வைத்திருக்க விரும்புகிறேன் மற்றும் நான் ஏதாவது குறைவாக இயங்கும் போது என்னிடம் சொல்ல விரும்புகிறேன்
+general_quirky,cooking_recipe,கடவுளிடம் இருந்து அனைத்தையும் மறைக்க முடியும் என்று மக்கள் எப்படி நினைக்கிறார்கள்
+general_quirky,transport_taxi,எனக்கு ஒரு தொட்டி வேண்டும்
+general_quirky,social_post,நிலைமையை நிவர்த்தி செய்யவும்
+general_quirky,audio_volume_down,ஒல்லி நான் ஜேன் விழா பற்றி தெரிந்து கொள்ள விரும்புகிறேன்
+general_quirky,lists_query,give me the status on my available memory
+general_quirky,datetime_query,night time
+general_quirky,play_radio,thanks to ally for the photos
+general_quirky,qa_definition,meaning of a particular word
+general_quirky,calendar_query,tube was super busy today
+general_quirky,recommendation_locations,it would be great to dinner in this new opened restaurant downtown
+general_quirky,weather_query,the weather is sunny today
+general_quirky,qa_currency,hey google i hit a million dollar lottery jackpot
+general_quirky,datetime_query,how is the day today
+general_quirky,cooking_recipe,wakey wakey eggs and bakey
+general_quirky,news_query,what's been going on
+general_quirky,calendar_set,i got invited to the pub on saturday
+general_quirky,qa_factoid,tell me something about america
+general_quirky,news_query,sports
+general_quirky,recommendation_movies,hey what are some good movies coming out soon
+general_quirky,audio_volume_down,when i want it to take down notes
+general_quirky,news_query,wikipedia topics
+general_quirky,general_greet,what's up
+general_quirky,qa_factoid,breeds of dog that are most hypoallergenic
+general_quirky,qa_definition,mobile
+general_quirky,weather_query,i got drenched in the rain
+general_quirky,qa_factoid,fashion
+general_quirky,transport_taxi,get me answers
+general_quirky,datetime_query,what i did at this time
+general_quirky,iot_cleaning,the cosmos
+general_quirky,news_query,heating levels at what times in the apt
+general_quirky,weather_query,forecast rates
+general_quirky,news_query,recent advice concerning google seo
+general_quirky,cooking_recipe,ingredients needed at grocery store
+general_quirky,play_game,space research
+general_quirky,qa_factoid,books
+general_quirky,datetime_query,when is it
+general_quirky,qa_factoid,explain to me about what different countries are represented in the book of revelation
+general_quirky,cooking_recipe,what should i cook tonight
+general_quirky,qa_factoid,tell me what happens when we die
+general_quirky,calendar_set,set up a date for just you and me
+general_quirky,cooking_recipe,sum up all the things for me i could do to make myself happier
+general_quirky,cooking_recipe,if there were ten easy steps to make myself rich what would they be
+general_quirky,calendar_query,what is my location
+general_quirky,cooking_recipe,when defining words give thesaurus and use in a sentence to make it clearer
+general_quirky,qa_factoid,who are the top five all time n. h. l. goal scorers
+general_quirky,iot_hue_lightchange,tell me the lucky color of today
+general_quirky,calendar_query,read a poem for me
+general_quirky,weather_query,is there a correlation between the weather in beijing and nasdaq prices over the last week
+general_quirky,qa_factoid,will the world come to an end when
+general_quirky,calendar_query,when is the next touring
+general_quirky,news_query,tell me the most strange thing happening in the world today
+general_quirky,qa_factoid,which religion is most true
+general_quirky,lists_query,i need to keep two toddlers busy tell me what to do
+general_quirky,qa_definition,define yourself in one word
+general_quirky,email_querycontact,get me details of this person
+general_quirky,news_query,what is the factor that let modi win the election
+general_quirky,qa_factoid,earthquake prediction
+general_quirky,cooking_recipe,what kind of implement is a broiler and how do i use it
+general_quirky,social_post,if it is a consumer good then what is the customer feedback
+general_quirky,social_post,how people are thinking in such a manner that they can hide everything from god
+general_quirky,weather_query,i need a manger
+general_quirky,email_querycontact,address the situation
