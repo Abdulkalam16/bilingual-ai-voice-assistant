@@ -381,6 +381,12 @@ WINDOWS_APPS = {
     "paint": ("Paint", "exec", ["mspaint.exe"]),
 
     "camera": ("Camera", "startfile", "microsoft.windows.camera:"),
+
+    "claude": ("Claude", "startfile", r"shell:AppsFolder\Claude_pzs8sxrjxfjjc!Claude"),
+    "க்ளாட்": ("Claude", "startfile", r"shell:AppsFolder\Claude_pzs8sxrjxfjjc!Claude"),
+
+    "chatgpt": ("ChatGPT", "startfile", r"shell:AppsFolder\OpenAI.Codex_2p2nqsd0c76g0!App"),
+    "chat gpt": ("ChatGPT", "startfile", r"shell:AppsFolder\OpenAI.Codex_2p2nqsd0c76g0!App"),
 }
 
 
