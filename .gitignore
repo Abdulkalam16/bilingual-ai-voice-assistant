@@ -29,3 +29,6 @@ models/tfidf_vectorizer.pkl
 
 #dll problems
 download_dataset.py
+
+#ml pdf
+documents/
