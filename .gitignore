@@ -38,3 +38,7 @@ documents/
 
 #embedding cache
 embed_cache/
+
+
+#index cache
+index_cache/
