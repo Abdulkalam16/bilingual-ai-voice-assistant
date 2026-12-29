@@ -1,0 +1,7 @@
+Test samples : 5948
+Correct      : 4940
+Accuracy     : 0.8305
+Macro F1     : 0.8031
+Weighted F1  : 0.8297
+Tamil accuracy: 0.8194 (2974 samples)
+English accuracy: 0.8416 (2974 samples)
