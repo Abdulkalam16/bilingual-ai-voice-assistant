@@ -559,9 +559,43 @@ def ask_llm(text, lang):
                     "Sorry, I couldn't fetch an answer right now.")
 
 
+# ---------- Safety confirmation ----------
+_pending = None  # (intent, original_text, lang) waiting for yes/no
+YES_WORDS = {"yes", "yes please", "confirm", "ஆம்", "ஆமா", "ஆமாம்"}
+NO_WORDS = {"no", "cancel", "இல்லை", "வேண்டாம்"}
+
+
+_retried = False
+
+
+def _check_pending(text):
+    """Handle the reply to a confirmation question."""
+    global _pending, _retried
+    if _pending is None:
+        return None
+    intent, original, lang = _pending
+    word = text.lower().strip(" .!?,")
+
+    if word not in YES_WORDS | NO_WORDS and not _retried:  # ask once more
+        _retried = True
+        return _msg(lang, "ஆம் அல்லது இல்லை என்று சொல்லுங்கள்.",
+                    "Please say yes or no."), intent, 9.99
+
+    _pending, _retried = None, False
+    if word in YES_WORDS:
+        return handle_alarm(intent, original, lang), intent, 9.99
+    if word in NO_WORDS:
+        return _msg(lang, "சரி, ரத்து செய்யப்பட்டது.", "Okay, cancelled."), intent, 9.99
+    return None  # not an answer: cancel and treat as a normal command
+
+
 def respond(text, language=None):
     """Returns (reply, intent, score). Language is auto-detected from text."""
     lang = _resolve_lang(text)
+
+    confirmed = _check_pending(text)
+    if confirmed:
+        return confirmed
 
     if is_greeting(text):
         reply = STATIC_REPLIES[lang]["general_greet"]
@@ -595,6 +629,13 @@ def respond(text, language=None):
     if intent in ("audio_volume_up", "audio_volume_down", "audio_volume_mute", "audio_volume_other"):
         reply = handle_volume(intent, text, lang)
         _save_to_history(text, reply)
+        return reply, intent, score
+
+    if intent == "alarm_remove" and _load_alarms():
+        global _pending
+        _pending = (intent, text, lang)
+        reply = _msg(lang, "அலாரத்தை நீக்கவா? ஆம் அல்லது இல்லை என்று சொல்லுங்கள்.",
+                     "Delete the alarm? Say yes or no.")
         return reply, intent, score
 
     if intent in ("alarm_set", "alarm_query", "alarm_remove"):
