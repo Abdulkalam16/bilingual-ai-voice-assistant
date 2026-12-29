@@ -470,13 +470,13 @@ def _override_system_intent(text, intent, score):
     t = text.lower()
 
     # Alarm
-    if _has_word(t, ("alarm", "alarms", "அலாரம்")):
-        if _has_word(t, ("remove", "delete", "cancel", "நீக்கு", "ரத்து")):
-            return "alarm_remove", RULE_SCORE
-        if _has_word(t, ("check", "show", "list", "what", "என்ன", "பார்", "சரிபார்")):
-            return "alarm_query", RULE_SCORE
-        if _has_word(t, ("set", "wake", "in", "வை", "அமை")):
-            return "alarm_set", RULE_SCORE
+    if _has_word(t, ("alarm", "alarms", "அலாரம்", "அழாரம்", "அலார்ம்")):
+         if _has_word(t, ("remove", "delete", "cancel", "நீக்கு", "ரத்து")):
+                return "alarm_remove", RULE_SCORE
+         if _has_word(t, ("check", "show", "list", "what", "என்ன", "பார்", "சரிபார்")):
+                return "alarm_query", RULE_SCORE
+         if _has_word(t, ("set", "wake", "in", "வை", "அமை", "செட்")):
+                return "alarm_set", RULE_SCORE
 
     # YouTube search/play (with verb OR "<query> on/in youtube", ignoring general questions)
     if _has_word(t, ("youtube", "you tube", "யூடியூப்", "யூடியூபில்")):
