@@ -235,10 +235,11 @@ def _extract_alarm_time(text):
     """'in 5 minutes', '6:30 am', '7 pm', '18:15' -> 'HH:MM' (24h) or None"""
     t = text.lower()
 
-    m = re.search(r"\bin\s+(\d{1,3})\s*(minute|minutes|min|mins)\b", t)
+    m = re.search(r"(?<![:\d])(?<!at )\b(\d{1,3})\s*(minutes?|mins?|hours?|hrs?)\b", t)
     if m:
-        when = datetime.now() + timedelta(minutes=int(m.group(1)))
-        return when.strftime("%H:%M")
+        amount = int(m.group(1))
+        delta = timedelta(hours=amount) if m.group(2).startswith("h") else timedelta(minutes=amount)
+        return (datetime.now() + delta).strftime("%H:%M")
 
     m = re.search(r"\b(\d{1,2})(?::(\d{2}))?\s*(a\.?m\.?|p\.?m\.?)?(?!\w)", t)
     if not m:
@@ -258,6 +259,16 @@ def _extract_alarm_time(text):
             hour = 0
     elif hour > 23:
         return None
+    elif 1 <= hour <= 12:
+        # No am/pm: use words like மாலை / night
+        if _has_word(t, ("இரவு", "night", "tonight")):
+            hour = 0 if hour == 12 else (hour + 12 if hour >= 5 else hour)
+        elif _has_word(t, ("மாலை", "evening", "afternoon")):
+            hour = hour + 12 if hour < 12 else hour
+        elif _has_word(t, ("மதியம்",)):
+            hour = hour + 12 if hour <= 5 else hour
+        elif _has_word(t, ("காலை", "morning")):
+            hour = 0 if hour == 12 else hour
     return f"{hour:02d}:{minute:02d}"
 
 
@@ -302,6 +313,9 @@ def handle_alarm(intent, text, lang):
                 _save_alarms(alarms)
                 return _msg(lang, f"{_pretty(t)} அலாரம் நீக்கப்பட்டது.",
                             f"Alarm for {_pretty(t)} removed.")
+            if t:  # asked for a specific time that doesn't exist: delete nothing
+                return _msg(lang, f"{_pretty(t)} மணிக்கு அலாரம் இல்லை.",
+                            f"There is no alarm for {_pretty(t)}.")
             removed = alarms.pop()
             _save_alarms(alarms)
             return _msg(lang, f"கடைசியாக இருந்த {_pretty(removed)} அலாரம் நீக்கப்பட்டது.",
@@ -412,6 +426,7 @@ def _extract_youtube_query(t):
 
 def handle_open(text, lang):
     t = text.lower().strip()
+    t = t.replace("google chrome", "chrome")  # else the Google website matches first
 
     # 1. Any YouTube search/play request
     yt_query = _extract_youtube_query(t)
