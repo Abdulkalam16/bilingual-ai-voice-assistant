@@ -235,6 +235,10 @@ def _extract_alarm_time(text):
     """'in 5 minutes', '6:30 am', '7 pm', '18:15' -> 'HH:MM' (24h) or None"""
     t = text.lower()
 
+    m = re.search(r"\b(\d{1,3})\s*(?:நிமி|மினி)", t)
+    if m:
+        return (datetime.now() + timedelta(minutes=int(m.group(1)))).strftime("%H:%M")
+
     m = re.search(r"(?<![:\d])(?<!at )\b(\d{1,3})\s*(minutes?|mins?|hours?|hrs?)\b", t)
     if m:
         amount = int(m.group(1))
@@ -606,6 +610,8 @@ def _check_pending(text):
 
 def respond(text, language=None):
     """Returns (reply, intent, score). Language is auto-detected from text."""
+    # Whisper often misspells "YouTube" in Tamil
+    text = re.sub(r"யூ\s?(?:ட்|டு)\S*", "யூடியூப்", text)
     lang = _resolve_lang(text)
 
     confirmed = _check_pending(text)
