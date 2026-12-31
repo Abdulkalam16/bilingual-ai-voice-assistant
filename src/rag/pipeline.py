@@ -1,8 +1,25 @@
-"""Threshold check and command-line loop."""
+"""Search, threshold check, answer and citations."""
+import time
+
+from .generator import NOT_FOUND, generate_answer
 from .retriever import build_index, load_model, search
 
 THRESHOLD = 0.56
-NOT_FOUND = "Information not found in uploaded documents."
+
+
+def answer(question, model, chunks, vectors):
+    """Return (answer_text, sources). Sources come from the search, not the LLM."""
+    results = search(question, model, chunks, vectors)
+    if results[0][0] < THRESHOLD:
+        return NOT_FOUND, []
+
+    used = [c for score, c in results if score >= THRESHOLD]
+    text = generate_answer(question, used)
+    if NOT_FOUND.rstrip(".").lower() in text.lower():
+        return NOT_FOUND, []
+
+    sources = sorted({(c["file"], c["page"]) for c in used})
+    return text, sources
 
 
 def main():
@@ -10,20 +27,23 @@ def main():
     chunks, vectors = build_index(model)
     if not chunks:
         raise SystemExit("Put at least one PDF inside the 'documents' folder.")
-    print(f"Indexed {len(chunks)} chunks. Type q to quit.")
+    print("Type q to quit.")
     while True:
         question = input("\nQuestion: ").strip()
         if question.lower() == "q":
             break
         if not question:
             continue
-        results = search(question, model, chunks, vectors)
-        if results[0][0] < THRESHOLD:
-            print(NOT_FOUND)
+        start = time.time()
+        try:
+            text, sources = answer(question, model, chunks, vectors)
+        except Exception as e:
+            print(f"Could not get an answer. Is Ollama running? ({e})")
             continue
-        for score, c in results:
-            print(f"\n[{score:.3f}] {c['file']} - page {c['page']}")
-            print(c["text"][:250] + "...")
+        print(f"\n{text}")
+        for file, page in sources:
+            print(f"  Source: {file}, page {page}")
+        print(f"  Time: {time.time() - start:.1f} s")
 
 
 if __name__ == "__main__":
