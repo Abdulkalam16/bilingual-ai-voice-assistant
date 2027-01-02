@@ -584,8 +584,10 @@ def _try_rag(text, lang):
         return f"{reply}\n{src_text}"
     except Exception as e:
         print(f"[RAG Error]: {e}")
+        if _is_notes_query(text):
+            return _msg(lang, "நோட்ஸ் தேட முடியவில்லை.",
+                        "I couldn't search your notes. Is Ollama running?")
         return None
-
 
 def ask_llm(text, lang):
     if not gemini_client:
@@ -718,7 +720,6 @@ def respond(text, language=None):
     rag_reply = _try_rag(text, lang)
 
     if rag_reply:
-        _save_to_history(text, rag_reply)
         return rag_reply, f"{intent} -> rag", score
 
     if explicit_notes:
