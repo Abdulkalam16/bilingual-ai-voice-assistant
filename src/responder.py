@@ -15,7 +15,7 @@ from google import genai
 from google.genai import types
 
 from src.intent import predict_intent
-from src.rag.pipeline import answer as rag_answer, build_index, load_model
+from src.rag.pipeline import answer as rag_answer, get_rag_data
 
 
 load_dotenv()
@@ -543,7 +543,6 @@ def _save_to_history(user_text, assistant_text):
         del CHAT_HISTORY[:-MAX_HISTORY_MESSAGES]
 
 _rag_lock = threading.Lock()
-_rag_data = None
 
 NOTES_KEYWORDS = (
     "my notes", "in notes", "from notes", "notes", "pdf", "pdfs",
@@ -558,7 +557,6 @@ def _is_notes_query(text):
 
 def _try_rag(text, lang):
     """Returns RAG answer with sources, or None if not found / unavailable."""
-    global _rag_data
 
     # Tamil-script question usually won't match English embeddings -> skip to Gemini
     if lang == "ta" and not _is_notes_query(text):
@@ -566,12 +564,7 @@ def _try_rag(text, lang):
 
     try:
         with _rag_lock:
-            if _rag_data is None:
-                model = load_model()
-                chunks, vectors = build_index(model)
-                _rag_data = (model, chunks, vectors)
-
-            model, chunks, vectors = _rag_data
+            model, chunks, vectors = get_rag_data()
             if not chunks:
                 return None
 

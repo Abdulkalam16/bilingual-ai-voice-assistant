@@ -10,7 +10,6 @@ from src.text_to_speech import text_to_speech
 responder.YES_WORDS.update({"yeah", "yep"})
 responder.NO_WORDS.update({"nope", "இல்ல", "வேணாம்"})
 
-_notes = None  # (answer function, model, chunks, vectors), loaded on first use
 
 
 def play_and_wait(path):
@@ -71,19 +70,12 @@ def answer(text):
 
 def answer_from_notes(question):
     """Offline PDF Q&A. Never calls Gemini or Edge TTS."""
-    global _notes
     try:
-        if _notes is None:
-            print("Loading notes...")
-            from src.rag.pipeline import answer as rag_answer
-            from src.rag.retriever import build_index, load_model
-            model = load_model()
-            chunks, vectors = build_index(model)
-            if not chunks:
-                print("Put at least one PDF inside the 'documents' folder.")
-                return
-            _notes = (rag_answer, model, chunks, vectors)
-        rag_answer, model, chunks, vectors = _notes
+        from src.rag.pipeline import answer as rag_answer, get_rag_data
+        model, chunks, vectors = get_rag_data()
+        if not chunks:
+            print("Put at least one PDF inside the 'documents' folder.")
+            return
         start = time.time()
         reply, sources = rag_answer(question, model, chunks, vectors)
     except Exception as e:

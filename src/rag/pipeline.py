@@ -1,10 +1,24 @@
 """Search, threshold check, answer and citations."""
+import threading
 import time
 
 from .generator import NOT_FOUND, generate_answer
 from .retriever import build_index, load_model, search
 
 THRESHOLD = 0.56
+_rag_lock = threading.Lock()
+_rag_cache = None
+
+
+def get_rag_data():
+    """Load the model and PDF index once and share them."""
+    global _rag_cache
+    with _rag_lock:
+        if _rag_cache is None:
+            model = load_model()
+            chunks, vectors = build_index(model)
+            _rag_cache = (model, chunks, vectors)
+        return _rag_cache
 
 
 def answer(question, model, chunks, vectors):
