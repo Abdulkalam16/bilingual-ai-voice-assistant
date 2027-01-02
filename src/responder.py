@@ -15,6 +15,8 @@ from google import genai
 from google.genai import types
 
 from src.intent import predict_intent
+from src.rag.pipeline import answer as rag_answer, build_index, load_model
+
 
 load_dotenv()
 
@@ -540,6 +542,50 @@ def _save_to_history(user_text, assistant_text):
     if len(CHAT_HISTORY) > MAX_HISTORY_MESSAGES:
         del CHAT_HISTORY[:-MAX_HISTORY_MESSAGES]
 
+_rag_lock = threading.Lock()
+_rag_data = None
+
+NOTES_KEYWORDS = (
+    "my notes", "in notes", "from notes", "notes", "pdf", "pdfs",
+    "document", "documents", "uploaded", "study guide", "notes la",
+    "நோட்ஸ்", "ஆவணம்", "பிடிஎஃப்",
+)
+
+
+def _is_notes_query(text):
+    return _has_word(text.lower(), NOTES_KEYWORDS)
+
+
+def _try_rag(text, lang):
+    """Returns RAG answer with sources, or None if not found / unavailable."""
+    global _rag_data
+
+    # Tamil-script question usually won't match English embeddings -> skip to Gemini
+    if lang == "ta" and not _is_notes_query(text):
+        return None
+
+    try:
+        with _rag_lock:
+            if _rag_data is None:
+                model = load_model()
+                chunks, vectors = build_index(model)
+                _rag_data = (model, chunks, vectors)
+
+            model, chunks, vectors = _rag_data
+            if not chunks:
+                return None
+
+            reply, sources = rag_answer(text, model, chunks, vectors)
+
+        if not sources:
+            return None
+
+        src_text = "\n".join(f"Source: {file}, page {page}" for file, page in sources)
+        return f"{reply}\n{src_text}"
+    except Exception as e:
+        print(f"[RAG Error]: {e}")
+        return None
+
 
 def ask_llm(text, lang):
     if not gemini_client:
@@ -668,6 +714,20 @@ def respond(text, language=None):
         reply = STATIC_REPLIES[lang][intent]
         _save_to_history(text, reply)
         return reply, intent, score
+    explicit_notes = _is_notes_query(text)
+    rag_reply = _try_rag(text, lang)
+
+    if rag_reply:
+        _save_to_history(text, rag_reply)
+        return rag_reply, f"{intent} -> rag", score
+
+    if explicit_notes:
+        reply = _msg(
+            lang,
+            "பதிவேற்றிய ஆவணங்களில் இந்தத் தகவல் இல்லை.",
+            "Information not found in uploaded documents.",
+        )
+        return reply, f"{intent} -> rag_miss", score
 
     return ask_llm(text, lang), f"{intent} -> llm", score
 
